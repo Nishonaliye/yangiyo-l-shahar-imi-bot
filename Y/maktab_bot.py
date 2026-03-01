@@ -1,0 +1,1 @@
+worker: python C:\Users\hp\OneDrive\Desktop\Y\maktab_bot.py
